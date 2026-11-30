@@ -251,6 +251,11 @@
 </div>
 
 </br>
+<div align="center">
+<a href="https://lounge.ai/@orliluq"><img src="https://lounge.ai/api/badge/orliluq" alt="Orli Dun on AI Lounge" height="28"></a>
+</div>
+</br>
+</br>
 
 <div align="center"><img src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31pgvc4glhjiw7yfprn6mfkmzkmi&redirect=true(https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31pgvc4glhjiw7yfprn6mfkmzkmi&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=a1369d)" /></div> 
 
