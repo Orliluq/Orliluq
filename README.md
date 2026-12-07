@@ -98,17 +98,17 @@
 
 <table>
   <tr>
-     <td align="center" width="150">
+     <td align="center" width="100">
       <a href="https://badgeclaimed.com/app/badges/982c5df6-f2cd-4b3c-b64c-35ca5d75d760">
         <img width="100" alt="ai" src="https://github.com/user-attachments/assets/6e1b662d-0ae8-4857-88b8-31c62efee783" />
       </a>
     </td>
-     <td align="center" width="150">
+     <td align="center" width="100">
       <a href="https://badgeclaimed.com/app/badges/cb860063-a4c5-42d2-8a05-e26a694812db">
         <img width="100" alt="candidate" src="https://github.com/user-attachments/assets/7cb2aedb-cf61-4562-abb7-13a3ef2e4e86" />
       </a>
     </td>
-    <td align="center" width="150">
+    <td align="center" width="100">
       <a href="https://www.credly.com/badges/63ba6362-1793-4abf-8b32-1a9def289ce2">
         <img width="100" alt="linux" src="https://github.com/user-attachments/assets/b89efa3b-3a02-478c-a688-1540a698a767" />
       </a>
