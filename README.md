@@ -98,6 +98,16 @@
 
 <table>
   <tr>
+    <td align="center" width="100">
+      <a href="https://badgeclaimed.com/app/badges/1d250cca-d535-441d-b9cc-61cc65a7e06b">
+        <img width="100" alt="ai-agent" src="https://github.com/user-attachments/assets/f4913df0-8892-4d28-b8d5-ceeb9feaecd6" />
+      </a>
+    </td>
+    <td align="center" width="100">
+      <a href="https://badgeclaimed.com/app/badges/ce373fa4-59f9-47c2-a829-3ef3f75f83aa">
+        <img width="100" alt="lifelong" src="https://github.com/user-attachments/assets/88221965-1ecf-4431-a662-85bc7ce4a302" />
+      </a>
+    </td>
      <td align="center" width="100">
       <a href="https://badgeclaimed.com/app/badges/982c5df6-f2cd-4b3c-b64c-35ca5d75d760">
         <img width="100" alt="ai" src="https://github.com/user-attachments/assets/6e1b662d-0ae8-4857-88b8-31c62efee783" />
